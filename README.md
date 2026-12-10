@@ -1,10 +1,12 @@
 # The Printer Excuse Open
 
-A make.fun entry for the bounty "The Printer Excuse Open"
-(u-crisp-walrus-32-the-printer-excuse-open-a4195cb8).
+[![Make.fun competition](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![Rank](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/Namskuy/printer-excuse-open/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![Reward](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/Namskuy/printer-excuse-open/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
 
-The entry is one line of text — the funniest excuse for why the printer never works
-exactly when you need it most:
+Entry for the [The Printer Excuse Open](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+competition on make.fun: a program that writes one line of text — the funniest excuse for why the printer never works
+exactly when you need it most — to `entry.txt`.
 
 > I blamed the printer for the late report, IT checked the logs, and now Dave knows I printed it Tuesday and just forgot to pick it up.
 
